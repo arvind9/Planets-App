@@ -1,0 +1,22 @@
+.bg {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/planets-app/planets-bg-img.png');
+  height: 100vh;
+  font-family: Roboto;
+  color: #fff;
+  text-align: center;
+}
+.heading {
+  color: #05acff;
+  padding: 25px;
+  margin-top: 0;
+}
+.slick-prev {
+  left: 3% !important;
+
+  z-index: 1;
+}
+
+.slick-next {
+  right: 3% !important;
+  z-index: 1;
+}
